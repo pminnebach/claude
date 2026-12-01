@@ -1,0 +1,8 @@
+{
+  "name": "usage-meter",
+  "version": "0.1.0",
+  "description": "Live context-token usage and rate-limit bars with reset countdowns, stacked above the prompt",
+  "author": { "name": "Philip Minnebach" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

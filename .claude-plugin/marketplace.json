@@ -1,0 +1,11 @@
+{
+  "name": "pminnebach-claude",
+  "owner": { "name": "Philip Minnebach" },
+  "plugins": [
+    {
+      "name": "usage-meter",
+      "source": "./plugins/usage-meter",
+      "description": "Live context-token usage and rate-limit bars with reset countdowns, stacked above the prompt"
+    }
+  ]
+}
