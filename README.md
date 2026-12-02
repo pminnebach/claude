@@ -1,6 +1,6 @@
 # claude
 
-A personal Claude Code plugin marketplace (`pminnebach-claude`).
+A personal Claude Code plugin marketplace (`pminnebach`).
 
 | Plugin | What it does |
 | --- | --- |
@@ -10,7 +10,7 @@ A personal Claude Code plugin marketplace (`pminnebach-claude`).
 
 ```
 /plugin marketplace add pminnebach/claude
-/plugin install usage-meter@pminnebach-claude
+/plugin install usage-meter@pminnebach
 ```
 
 ## Have it load automatically in new sandboxes
@@ -20,12 +20,12 @@ Add this to `~/.claude/settings.json` (user-wide), or to a project's `.claude/se
 ```json
 {
   "extraKnownMarketplaces": {
-    "pminnebach-claude": {
+    "pminnebach": {
       "source": { "source": "github", "repo": "pminnebach/claude" }
     }
   },
   "enabledPlugins": {
-    "usage-meter@pminnebach-claude": true
+    "usage-meter@pminnebach": true
   }
 }
 ```
